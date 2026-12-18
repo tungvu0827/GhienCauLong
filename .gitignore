@@ -5,5 +5,5 @@ coverage/
 backup/
 .DS_Store
 *.log
+*.lnk
 .env*
-!.env.example

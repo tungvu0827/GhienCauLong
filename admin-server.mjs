@@ -1,7 +1,7 @@
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
-import { exec } from 'node:child_process';
+import { exec, execFile } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { validateData } from './scripts/check-data.mjs';
 
@@ -345,6 +345,140 @@ async function handleUploadImage(req, res) {
   }
 }
 
+let isPublishing = false;
+
+function runGit(args) {
+  return new Promise((resolve, reject) => {
+    execFile(
+      'git',
+      args,
+      { cwd: ROOT_DIR, windowsHide: true, timeout: 60000, maxBuffer: 4 * 1024 * 1024 },
+      (err, stdout, stderr) => {
+        if (err) {
+          const detail = (stderr || stdout || err.message || '').trim();
+          const wrapped = new Error(detail);
+          wrapped.code = err.code;
+          return reject(wrapped);
+        }
+        resolve({ stdout: (stdout || '').trim(), stderr: (stderr || '').trim() });
+      }
+    );
+  });
+}
+
+function formatCommitTimestamp(date) {
+  const pad = (n) => String(n).padStart(2, '0');
+  return `${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(date.getDate())} ${pad(date.getHours())}:${pad(date.getMinutes())}:${pad(date.getSeconds())}`;
+}
+
+async function handlePublish(req, res) {
+  if (isPublishing) {
+    return sendJson(res, 409, {
+      ok: false,
+      error: 'Đang có tiến trình đăng lên web, vui lòng đợi xong.',
+    });
+  }
+
+  isPublishing = true;
+  try {
+    try {
+      await runGit(['--version']);
+    } catch {
+      return sendJson(res, 500, {
+        ok: false,
+        error: 'Máy chưa cài Git. Hãy tải Git for Windows tại https://git-scm.com/download/win rồi thử lại.',
+      });
+    }
+
+    const { stdout: branch } = await runGit(['rev-parse', '--abbrev-ref', 'HEAD']);
+    if (branch.toLowerCase() !== 'main') {
+      return sendJson(res, 400, {
+        ok: false,
+        error: `Đang ở nhánh "${branch}", không phải main. Website chỉ cập nhật từ nhánh main.`,
+      });
+    }
+
+    let parsedData;
+    try {
+      parsedData = JSON.parse(fs.readFileSync(DATA_FILE, 'utf8'));
+    } catch (err) {
+      return sendJson(res, 400, {
+        ok: false,
+        error: `Không đọc được public/data.json: ${err.message}`,
+      });
+    }
+    const validationErrors = validateData(parsedData);
+    if (validationErrors.length > 0) {
+      return sendJson(res, 400, {
+        ok: false,
+        error: 'Dữ liệu public/data.json chưa hợp lệ.',
+        errors: validationErrors,
+      });
+    }
+
+    const { stdout: publicStatus } = await runGit(['status', '--short', '--', 'public']);
+    let aheadCount = 0;
+    try {
+      const { stdout: aheadOut } = await runGit(['rev-list', '--count', '@{u}..HEAD']);
+      aheadCount = Number(aheadOut) || 0;
+    } catch {
+      aheadCount = 0;
+    }
+
+    if (!publicStatus && aheadCount === 0) {
+      return sendJson(res, 200, {
+        ok: true,
+        nothingToPublish: true,
+        message: 'Không có thay đổi mới nào để đăng lên web.',
+      });
+    }
+
+    if (publicStatus) {
+      await runGit(['add', 'public']);
+      const msg = `Cap nhat du lieu ${formatCommitTimestamp(new Date())}`;
+      try {
+        await runGit(['commit', '-m', msg]);
+      } catch (err) {
+        return sendJson(res, 500, {
+          ok: false,
+          error: `Lỗi khi tạo commit (kiểm tra git user.name / user.email): ${err.message}`,
+        });
+      }
+    }
+
+    try {
+      await runGit(['pull', '--rebase']);
+    } catch (err) {
+      return sendJson(res, 500, {
+        ok: false,
+        error: `Lỗi khi đồng bộ từ GitHub (git pull --rebase): ${err.message}`,
+      });
+    }
+
+    try {
+      await runGit(['push']);
+    } catch (err) {
+      return sendJson(res, 500, {
+        ok: false,
+        error: `Lỗi khi đẩy lên GitHub (git push). Hãy kiểm tra mạng hoặc đăng nhập GitHub rồi thử lại. Chi tiết: ${err.message}`,
+      });
+    }
+
+    return sendJson(res, 200, {
+      ok: true,
+      url: 'https://tungvu0827.github.io/GhienCauLong/',
+      message: 'Đã đăng lên web thành công! Đợi 1–2 phút rồi mở web kiểm tra.',
+    });
+  } catch (err) {
+    return sendJson(res, 500, {
+      ok: false,
+      error: `Lỗi khi đăng lên web: ${err.message}`,
+    });
+  } finally {
+    isPublishing = false;
+  }
+}
+
 const server = http.createServer(async (req, res) => {
   const rawUrl = req.url || '/';
   const rawPath = rawUrl.split('?')[0];
@@ -361,6 +495,9 @@ const server = http.createServer(async (req, res) => {
     }
     if (req.method === 'POST' && rawPath === '/api/upload-image') {
       return handleUploadImage(req, res);
+    }
+    if (req.method === 'POST' && rawPath === '/api/publish') {
+      return handlePublish(req, res);
     }
     return sendJson(res, 404, { ok: false, error: 'API Not Found' });
   }

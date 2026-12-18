@@ -1,19 +1,19 @@
 # Hướng dẫn Quản trị Ghiền Cầu Lông
 
-## 1. Cài đặt 1 lần duy nhất
-- Tải và cài **Node.js bản LTS** tại https://nodejs.org (bấm Next đến khi xong).
-- Tải và cài **Git for Windows** tại https://git-scm.com/download/win (bấm Next đến khi xong).
+## 1. Mở trang Quản trị
+- Bấm đúp biểu tượng **Quản trị Ghiền Cầu Lông** ngoài màn hình **Desktop** (hoặc ngay trong thư mục này).
+- Trình duyệt sẽ tự mở trang Quản trị.
 
-## 2. Đưa nút Quản trị ra màn hình Desktop
-- Chuột phải vào file `MO_QUAN_TRI_GCL.bat` → chọn **Send to** → **Desktop (create shortcut)**.
-- Muốn đổi biểu tượng đẹp hơn: chuột phải vào shortcut ngoài Desktop → **Properties** → **Change Icon...** → chọn biểu tượng → **OK**.
+## 2. Thêm / sửa VĐV, sản phẩm và ảnh
+- Chỉnh sửa thông tin trực tiếp trên trang Quản trị.
+- Chọn ảnh từ máy: ảnh tự lưu vào thư mục dự án, không cần tự chép tay.
+- Muốn lưu nháp trên máy (chưa đẩy lên web): bấm **💾 LƯU VÀO data.json**.
 
-## 3. Thêm / sửa VĐV và sản phẩm
-- Bấm đúp `MO_QUAN_TRI_GCL.bat` (hoặc shortcut trên Desktop): trình duyệt tự mở trang Quản trị.
-- Thêm/sửa thông tin, chọn ảnh từ máy (ảnh tự lưu vào `public/images/`).
-- Bấm nút **💾 LƯU VÀO data.json** để lưu vào máy.
-- Xong việc thì đóng cửa sổ đen để tắt server.
+## 3. Đăng lên website (1 bấm ngay trong app)
+- Khi chỉnh sửa xong, bấm nút **🚀 ĐĂNG LÊN WEB** ngay trên trang Quản trị → bấm **🚀 Đăng ngay**.
+- Hệ thống tự lưu dữ liệu và đẩy thẳng lên website. Đợi khoảng **1–2 phút** rồi mở https://tungvu0827.github.io/GhienCauLong/ để kiểm tra.
+- Xong việc có thể đóng trình duyệt và tắt cửa sổ dòng lệnh thu nhỏ trên thanh Taskbar.
 
-## 4. Đăng lên website & khôi phục bản cũ
-- Bấm đúp `DANG_LEN_WEB.bat` → bấm `Y` khi được hỏi → đợi 1–2 phút rồi mở web kiểm tra.
-- Nếu lỡ sửa nhầm và muốn lấy lại bản cũ: mở thư mục `backup/`, chép file `data-....json` mong muốn đè vào `public/data.json`.
+## 4. Khôi phục bản cũ (nếu lỡ sửa nhầm)
+- Mỗi lần lưu đều tự động tạo bản sao lưu trong thư mục ẩn `backup/` (`data-YYYYMMDD-HHMMSS.json`).
+- Có thể dùng nút **Nạp file data.json từ máy** trong trang Quản trị để nạp lại bản cũ đó rồi bấm **🚀 ĐĂNG LÊN WEB**.

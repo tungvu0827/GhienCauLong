@@ -10,7 +10,8 @@
   <meta property="og:type" content="website" />
   <meta property="og:image" content="https://tungvu0827.github.io/GhienCauLong/images/channel_cover.jpg" />
   <meta property="og:url" content="https://tungvu0827.github.io/GhienCauLong/" />
-  <link rel="icon" href="./images/avt-ghiencaulong.jpg" />
+  <link rel="icon" href="./favicon.ico" />
+  <link rel="apple-touch-icon" href="./images/avt-ghiencaulong.jpg" />
 
   <!-- Google Fonts: Outfit, Plus Jakarta Sans & Be Vietnam Pro -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -2901,6 +2902,9 @@
           <button type="button" class="btn-admin primary" id="btn-save-data-json" style="display:none; background:var(--accent-lime); color:#0B0F14; font-weight:800; border:none; cursor:pointer;">
             💾 LƯU VÀO data.json
           </button>
+          <button type="button" class="btn-admin primary" id="btn-publish-web" style="display:none; background:#22c55e; color:#0B0F14; font-weight:800; border:none; cursor:pointer;">
+            🚀 ĐĂNG LÊN WEB
+          </button>
           <button class="btn-admin primary" id="btn-export-json">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
             Tải về data.json mới
@@ -3434,18 +3438,22 @@
       if (btnSaveData) {
         btnSaveData.style.display = localAdminReady ? 'inline-flex' : 'none';
       }
+      const btnPublishWeb = document.getElementById('btn-publish-web');
+      if (btnPublishWeb) {
+        btnPublishWeb.style.display = localAdminReady ? 'inline-flex' : 'none';
+      }
       if (localAdminReady) {
         const guideList = document.getElementById('admin-guide-list');
         if (guideList) {
           guideList.innerHTML = `
             <li><strong>Hình ảnh:</strong> Ảnh chọn từ máy sẽ được chép thẳng vào thư mục <code>public/images/</code> và tự điền đường dẫn chuẩn.</li>
-            <li><strong>Thêm / Sửa / Xóa / Đổi vị trí:</strong> Sau khi chỉnh sửa xong, hãy bấm nút <strong>"💾 LƯU VÀO data.json"</strong> bên dưới để lưu thẳng vào <code>public/data.json</code> (tự động sao lưu bản cũ vào thư mục <code>backup/</code>).</li>
-            <li><strong>Đăng lên web:</strong> Khi đã lưu xong, đóng cửa sổ đen rồi chạy file <code>DANG_LEN_WEB.bat</code> để đẩy lên website.</li>
+            <li><strong>Lưu nháp trên máy:</strong> Bấm nút <strong>"💾 LƯU VÀO data.json"</strong> để lưu tạm vào máy (tự động sao lưu bản cũ vào thư mục <code>backup/</code>).</li>
+            <li><strong>Đăng lên web (1 bấm):</strong> Khi chỉnh xong, bấm thẳng nút <strong>"🚀 ĐĂNG LÊN WEB"</strong> ngay trên đây — hệ thống tự lưu và đẩy lên website sau 1–2 phút!</li>
           `;
         }
         const previewBarText = document.getElementById('preview-mode-bar-text');
         if (previewBarText) {
-          previewBarText.innerHTML = '⚠️ <strong>Đang xem trước trang chủ.</strong> Quay lại Quản trị để bấm <strong>LƯU VÀO data.json</strong>, sau đó chạy <code>DANG_LEN_WEB.bat</code> để đăng lên web.';
+          previewBarText.innerHTML = '⚠️ <strong>Đang xem trước trang chủ.</strong> Quay lại Quản trị để bấm <strong>🚀 ĐĂNG LÊN WEB</strong> (hệ thống tự lưu và cập nhật web).';
         }
       }
       return localAdminReady;
@@ -6384,7 +6392,7 @@
       renderHomeScreen();
       showToast(
         localAdminReady
-          ? "Đã đổi thứ tự VĐV! Bấm 'LƯU VÀO data.json' rồi chạy DANG_LEN_WEB.bat để lên web."
+          ? "Đã đổi thứ tự VĐV! Bấm '🚀 ĐĂNG LÊN WEB' (hoặc '💾 LƯU VÀO data.json') để cập nhật."
           : "Đã đổi thứ tự VĐV! Bấm 'Tải về data.json mới' để lưu vĩnh viễn."
       );
     }
@@ -6551,59 +6559,132 @@
       renderHomeScreen();
       showToast(
         localAdminReady
-          ? "Đã đổi thứ tự sản phẩm! Bấm 'LƯU VÀO data.json' rồi chạy DANG_LEN_WEB.bat để lên web."
+          ? "Đã đổi thứ tự sản phẩm! Bấm '🚀 ĐĂNG LÊN WEB' (hoặc '💾 LƯU VÀO data.json') để cập nhật."
           : "Đã đổi thứ tự sản phẩm! Bấm 'Tải về data.json mới' để lưu vĩnh viễn."
       );
+    }
+
+    async function saveDataToLocalServer() {
+      if (!localAdminReady || !appData) return { ok: false };
+      if (typeof syncCurrentFormToAppData === 'function') {
+        syncCurrentFormToAppData();
+      }
+      const clean = buildCleanData(appData);
+      try {
+        const res = await fetch('/api/save-data', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(clean)
+        });
+        const result = await res.json().catch(() => ({}));
+        if (!res.ok || !result.ok) {
+          const errList = Array.isArray(result.errors) && result.errors.length
+            ? result.errors
+            : [result.error || `Lỗi server (HTTP ${res.status})`];
+          const safeListHtml = '<ul style="text-align:left; padding-left:18px; margin:8px 0 0;">'
+            + errList.map(msg => `<li>${escapeHtml(msg)}</li>`).join('')
+            + '</ul>';
+          showConfirmDialog({
+            title: 'KHÔNG THỂ LƯU data.json',
+            message: `Dữ liệu chưa hợp lệ nên chưa được ghi vào file:${safeListHtml}`,
+            confirmText: 'Đã hiểu',
+            cancelText: 'Đóng',
+            isDanger: true,
+            onConfirm: () => {}
+          });
+          return { ok: false };
+        }
+        appData = clean;
+        lastSavedJson = JSON.stringify(clean);
+        renderAllScreens();
+        renderAdminLists();
+        return { ok: true };
+      } catch (err) {
+        showConfirmDialog({
+          title: 'LỖI KẾT NỐI SERVER',
+          message: escapeHtml(err.message || 'Không thể kết nối tới server cục bộ.'),
+          confirmText: 'Đã hiểu',
+          cancelText: 'Đóng',
+          isDanger: true,
+          onConfirm: () => {}
+        });
+        return { ok: false };
+      }
     }
 
     // Lưu thẳng vào public/data.json qua server cục bộ
     const btnSaveDataJson = document.getElementById('btn-save-data-json');
     if (btnSaveDataJson) {
       btnSaveDataJson.addEventListener('click', async () => {
-        if (!localAdminReady || !appData) return;
-        if (typeof syncCurrentFormToAppData === 'function') {
-          syncCurrentFormToAppData();
+        const res = await saveDataToLocalServer();
+        if (res.ok) {
+          showToast('Đã lưu vào data.json! Khi muốn cập nhật web, bấm nút "🚀 ĐĂNG LÊN WEB".');
         }
-        const clean = buildCleanData(appData);
-        try {
-          const res = await fetch('/api/save-data', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify(clean)
-          });
-          const result = await res.json().catch(() => ({}));
-          if (!res.ok || !result.ok) {
-            const errList = Array.isArray(result.errors) && result.errors.length
-              ? result.errors
-              : [result.error || `Lỗi server (HTTP ${res.status})`];
-            const safeListHtml = '<ul style="text-align:left; padding-left:18px; margin:8px 0 0;">'
-              + errList.map(msg => `<li>${escapeHtml(msg)}</li>`).join('')
-              + '</ul>';
-            showConfirmDialog({
-              title: 'KHÔNG THỂ LƯU data.json',
-              message: `Dữ liệu chưa hợp lệ nên chưa được ghi vào file:${safeListHtml}`,
-              confirmText: 'Đã hiểu',
-              cancelText: 'Đóng',
-              isDanger: true,
-              onConfirm: () => {}
-            });
-            return;
+      });
+    }
+
+    // Lưu và đẩy thẳng lên website (GitHub Pages) ngay trong app
+    const btnPublishWeb = document.getElementById('btn-publish-web');
+    if (btnPublishWeb) {
+      btnPublishWeb.addEventListener('click', () => {
+        if (!localAdminReady || !appData || btnPublishWeb.disabled) return;
+        showConfirmDialog({
+          title: 'ĐĂNG LÊN WEBSITE',
+          message: 'Hệ thống sẽ tự lưu dữ liệu mới nhất và đẩy thẳng lên website <strong>Ghiền Cầu Lông</strong>. Bạn muốn tiếp tục?',
+          confirmText: '🚀 Đăng ngay',
+          cancelText: 'Hủy',
+          onConfirm: async () => {
+            const origText = btnPublishWeb.textContent;
+            btnPublishWeb.disabled = true;
+            btnPublishWeb.textContent = '⏳ Đang đăng lên web...';
+            try {
+              const saved = await saveDataToLocalServer();
+              if (!saved.ok) return;
+
+              const res = await fetch('/api/publish', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: '{}'
+              });
+              const result = await res.json().catch(() => ({}));
+              if (!res.ok || !result.ok) {
+                showConfirmDialog({
+                  title: 'KHÔNG THỂ ĐĂNG LÊN WEB',
+                  message: escapeHtml(result.error || `Lỗi server (HTTP ${res.status})`),
+                  confirmText: 'Đã hiểu',
+                  cancelText: 'Đóng',
+                  isDanger: true,
+                  onConfirm: () => {}
+                });
+                return;
+              }
+              if (result.nothingToPublish) {
+                showToast('Không có thay đổi mới nào để đăng lên web.');
+                return;
+              }
+              const webUrl = result.url || 'https://tungvu0827.github.io/GhienCauLong/';
+              showConfirmDialog({
+                title: '✅ ĐĂNG LÊN WEB THÀNH CÔNG',
+                message: `Đã đẩy dữ liệu mới lên website!<br>Đợi khoảng 1–2 phút để web cập nhật xong.<br><br><a href="${escapeHtml(webUrl)}" target="_blank" rel="noopener" style="color:var(--accent-lime); font-weight:800; text-decoration:underline;">Mở trang Ghiền Cầu Lông ↗</a>`,
+                confirmText: 'Xong',
+                cancelText: 'Đóng',
+                onConfirm: () => {}
+              });
+            } catch (err) {
+              showConfirmDialog({
+                title: 'LỖI KẾT NỐI SERVER',
+                message: escapeHtml(err.message || 'Không thể kết nối tới server cục bộ.'),
+                confirmText: 'Đã hiểu',
+                cancelText: 'Đóng',
+                isDanger: true,
+                onConfirm: () => {}
+              });
+            } finally {
+              btnPublishWeb.disabled = false;
+              btnPublishWeb.textContent = origText;
+            }
           }
-          appData = clean;
-          lastSavedJson = JSON.stringify(clean);
-          renderAllScreens();
-          renderAdminLists();
-          showToast('Đã lưu vào data.json. Muốn lên web thì chạy DANG_LEN_WEB.bat');
-        } catch (err) {
-          showConfirmDialog({
-            title: 'LỖI KẾT NỐI SERVER',
-            message: escapeHtml(err.message || 'Không thể kết nối tới server cục bộ.'),
-            confirmText: 'Đã hiểu',
-            cancelText: 'Đóng',
-            isDanger: true,
-            onConfirm: () => {}
-          });
-        }
+        });
       });
     }
 
