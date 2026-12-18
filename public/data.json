@@ -32,7 +32,7 @@
           "type": "VỢT",
           "name": "Yonex ASTROX 88D PRO Black/Silver 3U G5 — Head Heavy, Stiff",
           "img": "./images/votlindan.jfif",
-          "link": " https://s.shopee.vn/5foXqFinrT"
+          "link": "https://s.shopee.vn/5foXqFinrT"
         },
         {
           "type": "GIÀY",
@@ -50,7 +50,7 @@
           "type": "CUỐN CÁN",
           "name": "Yonex Super Grap AC102EX Yellow",
           "img": "./images/grip_ac402dx.jpg",
-          "link": "https://s.shopee.vn/112iI8iwUZ "
+          "link": "https://s.shopee.vn/112iI8iwUZ"
         }
       ],
       "category": "Đánh đơn",
@@ -91,7 +91,7 @@
           "type": "CUỐN CÁN",
           "name": "Yonex Super Grap AC102EX Yellow",
           "img": "./images/cuonvotlcw.jfif",
-          "link": "https://s.shopee.vn/40gJsTrH2P "
+          "link": "https://s.shopee.vn/40gJsTrH2P"
         }
       ],
       "achievements": [
@@ -120,19 +120,19 @@
           "type": "VỢT",
           "name": "Yonex Astrox 99 Pro White Tiger 3U/4U, Nặng đầu, Siêu cứng",
           "img": "./images/votmmt.jfif",
-          "link": "https://s.shopee.vn/AUtna6G601 "
+          "link": "https://s.shopee.vn/AUtna6G601"
         },
         {
           "type": "GIÀY",
           "name": "Yonex Power Cushion 65Z3 Momota White Tiger",
           "img": "./images/giaymmt.jfif",
-          "link": "https://s.shopee.vn/30nmekGD7x "
+          "link": "https://s.shopee.vn/30nmekGD7x"
         },
         {
           "type": "CƯỚC",
           "name": "Yonex Aerobite Hybrid 0.67mm/0.61mm",
           "img": "./images/cuocmmt.jfif",
-          "link": "https://s.shopee.vn/8AVvAm0RXg "
+          "link": "https://s.shopee.vn/8AVvAm0RXg"
         },
         {
           "type": "CUỐN CÁN",
@@ -148,7 +148,7 @@
         "Career High #1 Đơn nam Thế giới"
       ],
       "category": "Đánh đơn",
-      "discipline": ""
+      "discipline": "Đơn Nam"
     },
     {
       "id": "lee-zii-jia",
@@ -165,9 +165,9 @@
       "gear": [
         {
           "type": "VỢT",
-          "name": "Victor Thruster Ryuga Metallic Nặng đầu 305mm, thân cứng ",
+          "name": "Victor Thruster Ryuga Metallic Nặng đầu 305mm, thân cứng",
           "img": "./images/vot-ljz.jpg",
-          "link": "https://s.shopee.vn/5AsFEgm7Sq "
+          "link": "https://s.shopee.vn/5AsFEgm7Sq"
         },
         {
           "type": "GIÀY",
@@ -179,13 +179,13 @@
           "type": "CƯỚC",
           "name": "Victor VBS-66N 0.66mm, nylon multifilament",
           "img": "./images/cuoclzj.jfif",
-          "link": " https://s.shopee.vn/3LQcyW8XBP"
+          "link": "https://s.shopee.vn/3LQcyW8XBP"
         },
         {
           "type": "CUỐN CÁN",
           "name": "Cuốn cán VG777",
           "img": "./images/cuoncanlzj.webp",
-          "link": "https://s.shopee.vn/8fS9MDxHPx "
+          "link": "https://s.shopee.vn/8fS9MDxHPx"
         }
       ],
       "achievements": [
@@ -193,7 +193,7 @@
         "#2 THẾ GIỚI (2022) — CAREER HIGH ĐƠN NAM — NỘI DUNG"
       ],
       "category": "Đánh đơn",
-      "discipline": ""
+      "discipline": "Đơn Nam"
     },
     {
       "id": "viktor-axelsen",
@@ -224,13 +224,13 @@
           "type": "GIÀY",
           "name": "Yonex Power Cushion 65Z4 VA",
           "img": "./images/giaydaide.jfif",
-          "link": "https://s.shopee.vn/qkNrUZutF "
+          "link": "https://s.shopee.vn/qkNrUZutF"
         },
         {
           "type": "CƯỚC",
           "name": "Yonex BG80 0.68mm",
           "img": "./images/cuocdaide.jfif",
-          "link": "https://s.shopee.vn/5VVAE65jzM "
+          "link": "https://s.shopee.vn/5VVAE65jzM"
         },
         {
           "type": "CUỐN CÁN",
@@ -291,7 +291,7 @@
         }
       ],
       "category": "Đánh đơn",
-      "discipline": ""
+      "discipline": "Đơn Nam"
     },
     {
       "id": "an-se-young",
@@ -316,14 +316,14 @@
           "type": "VỢT",
           "name": "Yonex ASTROX 77 PRO High Orange 4U G5 — Medium Stiff, Head Heavy",
           "img": "./images/votanseyoung.jfif",
-          "link": "https://s.shopee.vn/3Vk7SksUg2 ",
+          "link": "https://s.shopee.vn/3Vk7SksUg2",
           "imgZoom": 1
         },
         {
           "type": "GIÀY",
           "name": "Yonex Power Cushion AERUS Z Women 2nd Generation — Feather Light",
           "img": "./images/giay-anseyoung.jfif",
-          "link": " https://s.shopee.vn/7pt6cpzZGI ",
+          "link": "https://s.shopee.vn/7pt6cpzZGI",
           "imgZoom": 1
         },
         {
@@ -432,7 +432,7 @@
         },
         {
           "type": "CƯỚC",
-          "name": "Yonex BG80 0.68mm — Quick RepulsionYonex ",
+          "name": "Yonex BG80 0.68mm — Quick Repulsion",
           "img": "./images/cuockim.jfif",
           "link": "https://s.shopee.vn/4fw7iXQ3lI",
           "imgZoom": 1
@@ -471,7 +471,7 @@
           "type": "VỢT",
           "name": "Li-Ning BLADEX 880 SHIDA Pearl White 4U — G5/G6 retail",
           "img": "./images/votshida.webp",
-          "link": "https://s.shopee.vn/8V8qJ3DPY0 ",
+          "link": "https://s.shopee.vn/8V8qJ3DPY0",
           "imgZoom": 1
         },
         {
@@ -483,14 +483,14 @@
         },
         {
           "type": "CƯỚC",
-          "name": "Yonex Nanogy 95 (NBG95) 0.69mm ",
+          "name": "Yonex Nanogy 95 (NBG95) 0.69mm",
           "img": "./images/cuocshida.webp",
           "link": "https://s.shopee.vn/3VkALlCjWX",
           "imgZoom": 1
         },
         {
           "type": "CUỐN CÁN",
-          "name": "Cuốn cán Yonex Towel Grip ",
+          "name": "Cuốn cán Yonex Towel Grip",
           "img": "./images/quancanshida.jfif",
           "link": "https://s.shopee.vn/9AOX6eOCRN",
           "imgZoom": 1
@@ -522,7 +522,7 @@
           "type": "VỢT",
           "name": "VICTOR THRUSTER RYUGA II PRO Head Heavy — Stiff POWER RING PRO",
           "img": "./images/votginting.jfif",
-          "link": "https://s.shopee.vn/9V1SEttqiM ",
+          "link": "https://s.shopee.vn/9V1SEttqiM",
           "imgZoom": 1
         },
         {
@@ -536,12 +536,12 @@
           "type": "CƯỚC",
           "name": "VICTOR VBS-66N 0.66mm — High Resilience",
           "img": "./images/cuocginting.jfif",
-          "link": "https://s.shopee.vn/BTn7vOf7t ",
+          "link": "https://s.shopee.vn/BTn7vOf7t",
           "imgZoom": 1
         },
         {
           "type": "CUỐN CÁN",
-          "name": " Yonex Towel Grip",
+          "name": "Yonex Towel Grip",
           "img": "./images/quancanginting.jfif",
           "link": "https://s.shopee.vn/30nyVFQAki",
           "imgZoom": 1
@@ -549,7 +549,7 @@
       ]
     },
     {
-      "id": "tuyen-thu-moi",
+      "id": "chen-long",
       "name": "CHEN LONG",
       "country": "TRUNG QUỐC",
       "flag": "CN",
@@ -573,7 +573,7 @@
           "type": "VỢT",
           "name": "Li-Ning AXFORCE 80 Black Head Heavy — 6.6mm Shaft",
           "img": "./images/votchenlong.webp",
-          "link": "https://s.shopee.vn/9peJgi0ZkL ",
+          "link": "https://s.shopee.vn/9peJgi0ZkL",
           "imgZoom": 1
         },
         {
@@ -594,7 +594,7 @@
           "type": "CUỐN CÁN",
           "name": "Li-Ning GP3000",
           "img": "./images/quancanchenlong.webp",
-          "link": "https://s.shopee.vn/9V1TIpu3Y2 ",
+          "link": "https://s.shopee.vn/9V1TIpu3Y2",
           "imgZoom": 1
         }
       ]
@@ -624,7 +624,7 @@
           "type": "VỢT",
           "name": "Yonex ASTROX 88D PRO Black / Silver Head Heavy — Stiff 4U",
           "img": "./images/kunlavut-vot.jpg",
-          "link": "https://s.shopee.vn/7AdhtyLHPw ",
+          "link": "https://s.shopee.vn/7AdhtyLHPw",
           "imgZoom": 1
         },
         {
@@ -675,21 +675,21 @@
           "type": "VỢT",
           "name": "ICTOR AURASPEED 99 Black / Pink / Purple Stiff",
           "img": "./images/votantosen.jpg",
-          "link": "https://s.shopee.vn/6q0tFm07Iy ",
+          "link": "https://s.shopee.vn/6q0tFm07Iy",
           "imgZoom": 1
         },
         {
           "type": "GIÀY",
           "name": "VICTOR AURASPEED 90K METALLIC R Pale Turquoise 4U G5",
           "img": "./images/giayantonsen.webp",
-          "link": " https://s.shopee.vn/4fwOfppcfA",
+          "link": "https://s.shopee.vn/4fwOfppcfA",
           "imgZoom": 1
         },
         {
           "type": "CƯỚC",
           "name": "VICTOR A970NitroLite A Pearly White",
           "img": "./images/cuocantosen.webp",
-          "link": "https://s.shopee.vn/3B7ateywKN ",
+          "link": "https://s.shopee.vn/3B7ateywKN",
           "imgZoom": 1
         },
         {
@@ -725,28 +725,28 @@
           "type": "VỢT",
           "name": "Yonex NANOFLARE 800 PRO Deep Green Stiff — Head Light / Speed 4U",
           "img": "./images/vot-wang.webp",
-          "link": "https://s.shopee.vn/7ptR13K3kd ",
+          "link": "https://s.shopee.vn/7ptR13K3kd",
           "imgZoom": 1
         },
         {
           "type": "GIÀY",
           "name": "Yonex SUBAXIA GT Men GRPHT THRTTL Explosive Drive",
           "img": "./images/giay-wang.webp",
-          "link": "https://s.shopee.vn/4Vcz2zi3dY ",
+          "link": "https://s.shopee.vn/4Vcz2zi3dY",
           "imgZoom": 1
         },
         {
           "type": "CƯỚC",
           "name": "Yonex BG80 0.68mm Hard Feeling",
           "img": "./images/cuoc-wang.webp",
-          "link": " https://s.shopee.vn/1LfxHD26XJ ",
+          "link": "https://s.shopee.vn/1LfxHD26XJ",
           "imgZoom": 1
         },
         {
           "type": "CUỐN CÁN",
           "name": "Yonex SUPER GRAP AC102 Tacky Feel",
           "img": "./images/quan-can-wang.webp",
-          "link": " https://s.shopee.vn/7VGacbhPcq ",
+          "link": "https://s.shopee.vn/7VGacbhPcq",
           "imgZoom": 1
         }
       ]
@@ -775,28 +775,28 @@
           "type": "VỢT",
           "name": "Yonex ASTROX 100ZZ Extra Stiff — Head Heavy 3U/4U",
           "img": "./images/liang-vot.jfif",
-          "link": " https://s.shopee.vn/9peVO8UlCL ",
+          "link": "https://s.shopee.vn/9peVO8UlCL",
           "imgZoom": 1
         },
         {
           "type": "GIÀY",
           "name": "Yonex POWER CUSHION ECLIPSION Z 3rd Generation",
           "img": "./images/liang-giay.jfif",
-          "link": "https://s.shopee.vn/6L4dDlcCrV ",
+          "link": "https://s.shopee.vn/6L4dDlcCrV",
           "imgZoom": 1
         },
         {
           "type": "CƯỚC",
           "name": "Yonex EXBOLT 68 0.68mm Power",
           "img": "./images/liang-cuoc.jpg",
-          "link": "https://s.shopee.vn/8V97noBQmL ",
+          "link": "https://s.shopee.vn/8V97noBQmL",
           "imgZoom": 1
         },
         {
           "type": "CUỐN CÁN",
           "name": "Yonex SUPER GRAP AC102 Tacky Feel",
           "img": "./images/quancanliang.webp",
-          "link": "https://s.shopee.vn/9V1ezivyoc ",
+          "link": "https://s.shopee.vn/9V1ezivyoc",
           "imgZoom": 1
         }
       ]
@@ -824,7 +824,7 @@
       "gear": [
         {
           "type": "VỢT",
-          "name": "onex ARCSABER 11 PRO Grayish Pearl Stiff — Even Balance / Control 3U",
+          "name": "Yonex ARCSABER 11 PRO Grayish Pearl Stiff — Even Balance / Control 3U",
           "img": "./images/aaron-chia-vot.webp",
           "link": "https://s.shopee.vn/1qcDtHg3OE",
           "imgZoom": 1
@@ -833,12 +833,12 @@
           "type": "GIÀY",
           "name": "Yonex POWER CUSHION 65 Z4 MEN White SHB65Z4M",
           "img": "./images/aaron-chia-giay.webp",
-          "link": " https://s.shopee.vn/40giTAiCgB ",
+          "link": "https://s.shopee.vn/40giTAiCgB",
           "imgZoom": 1
         },
         {
           "type": "CƯỚC",
-          "name": "Yonex EXBOLT 65 0.65mm Quick Repulsio",
+          "name": "Yonex EXBOLT 65 0.65mm Quick Repulsion",
           "img": "./images/aaron-chia-cuoc.webp",
           "link": "https://s.shopee.vn/AKam0xH93Y",
           "imgZoom": 1
@@ -847,13 +847,13 @@
           "type": "CUỐN CÁN",
           "name": "Yonex SUPER GRAP AC102 Tacky Feel",
           "img": "./images/aaron-chia-quancan.webp",
-          "link": " https://s.shopee.vn/40giT5PBf4 ",
+          "link": "https://s.shopee.vn/40giT5PBf4",
           "imgZoom": 1
         }
       ]
     },
     {
-      "id": "tuyen-thu-moi-2",
+      "id": "soh-wooi-yik",
       "name": "SOH WOOI YIK",
       "country": "MALAYSIA",
       "flag": "MY",
@@ -875,16 +875,16 @@
       "gear": [
         {
           "type": "VỢT",
-          "name": "Yonex ASTROX 88D PRO Black / Silver Stiff — Head Heavy 4U ",
+          "name": "Yonex ASTROX 88D PRO Black / Silver Stiff — Head Heavy 4U",
           "img": "./images/soh-wooi-yik-vot.webp",
-          "link": "https://s.shopee.vn/1qcDtHg3OE ",
+          "link": "https://s.shopee.vn/1qcDtHg3OE",
           "imgZoom": 1
         },
         {
           "type": "GIÀY",
           "name": "Yonex POWER CUSHION 65 Z4 MEN White",
           "img": "./images/soh-wooi-yik-giay.webp",
-          "link": "https://s.shopee.vn/40giTAiCgB ",
+          "link": "https://s.shopee.vn/40giTAiCgB",
           "imgZoom": 1
         },
         {
@@ -928,28 +928,28 @@
           "type": "VỢT",
           "name": "Yonex ASTROX 77 PRO High Orange Medium Flex — Head Heavy",
           "img": "./images/feng-yanzhe-vot.jpg",
-          "link": "https://s.shopee.vn/AAHMel9r2J ",
+          "link": "https://s.shopee.vn/AAHMel9r2J",
           "imgZoom": 1
         },
         {
           "type": "GIÀY",
           "name": "Yonex POWER CUSHION 65 Z4 MEN White",
           "img": "./images/feng-yanzhe-giay.webp",
-          "link": " https://s.shopee.vn/1AaYC25Mf ",
+          "link": "https://s.shopee.vn/1AaYC25Mf",
           "imgZoom": 1
         },
         {
           "type": "CƯỚC",
           "name": "Yonex AEROBITE Mains 0.67mm",
           "img": "./images/feng-yanzhe-cuoc.webp",
-          "link": " https://s.shopee.vn/1AaYI8WvK ",
+          "link": "https://s.shopee.vn/1AaYI8WvK",
           "imgZoom": 1
         },
         {
           "type": "CUỐN CÁN",
           "name": "Yonex SUPER GRAP AC102-3",
           "img": "./images/feng-yanzhe-quancan.webp",
-          "link": "https://s.shopee.vn/7VGbU89q6B ",
+          "link": "https://s.shopee.vn/7VGbU89q6B",
           "imgZoom": 1
         }
       ]
@@ -977,36 +977,36 @@
       "gear": [
         {
           "type": "VỢT",
-          "name": "Yonex ASTROX 77 PRO High Orange Medium Flex — Head Heavy 4U G5 ",
+          "name": "Yonex ASTROX 77 PRO High Orange Medium Flex — Head Heavy 4U G5",
           "img": "./images/huang-dongping-vot.jpg",
-          "link": "https://s.shopee.vn/8V98fiY9O3 ",
+          "link": "https://s.shopee.vn/8V98fiY9O3",
           "imgZoom": 1
         },
         {
           "type": "GIÀY",
           "name": "Yonex POWER CUSHION 65 Z4 WOMEN White",
           "img": "./images/huang-doping-giay.webp",
-          "link": "https://s.shopee.vn/5LC6u2O98s ",
+          "link": "https://s.shopee.vn/5LC6u2O98s",
           "imgZoom": 1
         },
         {
           "type": "CƯỚC",
           "name": "Yonex BG66 ULTIMAX 0.65mm",
           "img": "./images/huang-doping-cuoc.webp",
-          "link": " https://s.shopee.vn/7VGbUBlwxg ",
+          "link": "https://s.shopee.vn/7VGbUBlwxg",
           "imgZoom": 1
         },
         {
           "type": "CUỐN CÁN",
           "name": "Yonex SUPER GRAP AC102 3 Wraps",
           "img": "./images/huang-doping-quancan.webp",
-          "link": "https://s.shopee.vn/3VkSiowuHp ",
+          "link": "https://s.shopee.vn/3VkSiowuHp",
           "imgZoom": 1
         }
       ]
     },
     {
-      "id": "tuyen-thu-moi-3",
+      "id": "lin-chun-yi",
       "name": "LIN CHUN YI",
       "country": "CHINESE TAIPEI",
       "flag": "🇹🇼",
@@ -1044,7 +1044,7 @@
           "type": "CƯỚC",
           "name": "Yonex BG80 0.68mm Hard Feelin",
           "img": "./images/linchunyi-cuoc.webp",
-          "link": " https://s.shopee.vn/20vjjPLY1v",
+          "link": "https://s.shopee.vn/20vjjPLY1v",
           "imgZoom": 1
         },
         {
@@ -1081,14 +1081,14 @@
           "type": "VỢT",
           "name": "Yonex NANOFLARE 1000Z Lightning Yellow Extra Stiff",
           "img": "./images/lakshya-sen-vot.webp",
-          "link": "https://s.shopee.vn/9peb6jFTVq ",
+          "link": "https://s.shopee.vn/9peb6jFTVq",
           "imgZoom": 1
         },
         {
           "type": "GIÀY",
           "name": "Yonex POWER CUSHION 65 Z4 MEN White All Around",
           "img": "./images/lakshya-sen-giay.webp",
-          "link": " https://s.shopee.vn/1AfOZu1sy",
+          "link": "https://s.shopee.vn/1AfOZu1sy",
           "imgZoom": 1
         },
         {
@@ -1102,7 +1102,7 @@
           "type": "CUỐN CÁN",
           "name": "Yonex SUPER GRAP AC102 3 Wraps Tacky Feel",
           "img": "./images/lakshya-sen-quancan.webp",
-          "link": " https://s.shopee.vn/3qNNxvRVOU",
+          "link": "https://s.shopee.vn/3qNNxvRVOU",
           "imgZoom": 1
         }
       ]
@@ -1132,14 +1132,14 @@
           "type": "VỢT",
           "name": "Yonex ARCSABER 11 PRO Grayish Pearl Stiff",
           "img": "./images/chirag-shetty-vot.webp",
-          "link": " https://s.shopee.vn/3B7pHfzDrk",
+          "link": "https://s.shopee.vn/3B7pHfzDrk",
           "imgZoom": 1
         },
         {
           "type": "GIÀY",
           "name": "Yonex POWER CUSHION 65Z4",
           "img": "./images/chirag-shetty-giay.webp",
-          "link": "https://s.shopee.vn/8pmC2AcWYZ ",
+          "link": "https://s.shopee.vn/8pmC2AcWYZ",
           "imgZoom": 1
         },
         {
@@ -1183,19 +1183,19 @@
           "type": "VỢT",
           "name": "Yonex DUORA Z-STRIKE Black",
           "img": "./images/satwiksairaj-rankireddy-vot.jpg",
-          "link": " https://s.shopee.vn/1VzbHjZteU",
+          "link": "https://s.shopee.vn/1VzbHjZteU",
           "imgZoom": 1
         },
         {
           "type": "GIÀY",
           "name": "Yonex POWER CUSHION 65Z4 MEN White",
           "img": "./images/satwiksairaj-rankireddy-giay.webp",
-          "link": " https://s.shopee.vn/8fSlozGM7e ",
+          "link": "https://s.shopee.vn/8fSlozGM7e",
           "imgZoom": 1
         },
         {
           "type": "CƯỚC",
-          "name": "Yonex BG80 0.68mm Hard Feeling ",
+          "name": "Yonex BG80 0.68mm Hard Feeling",
           "img": "./images/satwiksairaj-rankireddy-cuoc.webp",
           "link": "https://s.shopee.vn/20vrso4JNj",
           "imgZoom": 1
@@ -1204,7 +1204,7 @@
           "type": "CUỐN CÁN",
           "name": "Yonex TOWEL GRIP Cotton",
           "img": "./images/satwiksairaj-rankireddy-quancan.webp",
-          "link": " https://s.shopee.vn/6AlQqWmpkM",
+          "link": "https://s.shopee.vn/6AlQqWmpkM",
           "imgZoom": 1
         }
       ]
@@ -1232,23 +1232,23 @@
       "gear": [
         {
           "type": "VỢT",
-          "name": "Li-Ning AXFORCE 90 ",
+          "name": "Li-Ning AXFORCE 90",
           "img": "./images/watanabe-vot.webp",
-          "link": "https://s.shopee.vn/1BMrt6Dnbh ",
+          "link": "https://s.shopee.vn/1BMrt6Dnbh",
           "imgZoom": 1
         },
         {
           "type": "GIÀY",
           "name": "Li-Ning Blade DF-01 Max AYAU003",
           "img": "./images/watanabe-giay.webp",
-          "link": "https://s.shopee.vn/2LYpHOF8kr ",
+          "link": "https://s.shopee.vn/2LYpHOF8kr",
           "imgZoom": 1
         },
         {
           "type": "CƯỚC",
           "name": "Li-Ning No.1 AXJJ018 0.65mm",
           "img": "./images/watanabe-cuoc.webp",
-          "link": "https://s.shopee.vn/6VOOFAZDsK ",
+          "link": "https://s.shopee.vn/6VOOFAZDsK",
           "imgZoom": 1
         },
         {
@@ -1285,7 +1285,7 @@
           "type": "VỢT",
           "name": "Yonex NANOFLARE 700 PRO Midnight Purple Medium Flex",
           "img": "./images/higashino-vot.webp",
-          "link": "https://s.shopee.vn/7KxVFsY32C ",
+          "link": "https://s.shopee.vn/7KxVFsY32C",
           "imgZoom": 1
         },
         {
@@ -1336,28 +1336,28 @@
           "type": "VỢT",
           "name": "VICTOR DriveX 12 ZSW AJ Zswing Collection 2.0",
           "img": "./images/zhengsiwei-vot.jpg",
-          "link": "https://s.shopee.vn/4fwk6RBhcH ",
+          "link": "https://s.shopee.vn/4fwk6RBhcH",
           "imgZoom": 1
         },
         {
           "type": "GIÀY",
           "name": "VICTOR P8500NLiteZSW Zswing Collection 2.0",
           "img": "./images/zhengsiwei-giay.webp",
-          "link": "https://s.shopee.vn/7KxVHcgOQg ",
+          "link": "https://s.shopee.vn/7KxVHcgOQg",
           "imgZoom": 1
         },
         {
           "type": "CƯỚC",
-          "name": "Yonex AEROBITE 0.67mm ",
+          "name": "Yonex AEROBITE 0.67mm",
           "img": "./images/zhengsiwei-cuoc.webp",
-          "link": "https://s.shopee.vn/LnkwokwKJ ",
+          "link": "https://s.shopee.vn/LnkwokwKJ",
           "imgZoom": 1
         },
         {
           "type": "CUỐN CÁN",
           "name": "Cuốn cán VICTOR",
           "img": "./images/zhengsiwei-quancan.jfif",
-          "link": "https://s.shopee.vn/6fhoUUpzhX ",
+          "link": "https://s.shopee.vn/6fhoUUpzhX",
           "imgZoom": 1
         }
       ]
@@ -1418,7 +1418,7 @@
     {
       "id": "bs-1",
       "name": "TẤT CẦU LÔNG YONEX",
-      "desc": "Dày dặn, chống rộp chân tuyệt đối",
+      "desc": "Dày dặn, đỡ rộp chân khi đánh lâu",
       "price": "15.000đ",
       "img": "./images/tatthethaoyonex.webp",
       "link": "https://s.shopee.vn/1Vz1P4ts9A",
@@ -1436,6 +1436,7 @@
     {
       "id": "bs-3",
       "name": "MÓC KHÓA LƯỚI LEN HANDMADE",
+      "category": "Phụ kiện",
       "desc": "Treo balo cực xinh",
       "price": "12.000đ",
       "img": "./images/mockhoacaulong.webp",
@@ -1588,7 +1589,7 @@
     {
       "id": "bs-1789099623437",
       "name": "MIZUNO GATE SKY PLUS",
-      "category": "Phụ kiện",
+      "category": "Giày",
       "desc": "Êm, form rộng vừa, hợp người chơi ưu tiên thoải mái",
       "price": "1.464.000đ",
       "img": "./images/mizuno-gate-sky-plus.jpg",
@@ -1614,7 +1615,7 @@
     },
     {
       "id": "bg-1788842453526",
-      "name": "QUẤN CÁN YONEX — SIÊU BÁM TAY, RẺ VÔ ĐỊCH",
+      "name": "QUẤN CÁN YONEX — BÁM TAY, GIÁ RẺ",
       "price": "10.000đ",
       "img": "./images/quancanyonex.webp",
       "link": "https://s.shopee.vn/9V1Io2U7kC"
