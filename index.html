@@ -925,21 +925,23 @@
     /* LƯỚI TOÀN BỘ SẢN PHẨM BÁN CHẠY (MÀN HÌNH TẤT CẢ SẢN PHẨM) */
     .all-bestsellers-grid {
       display: grid;
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
       gap: 12px;
       padding-bottom: 60px;
+      min-width: 0;
+      max-width: 100%;
     }
 
     @media (min-width: 640px) {
       .all-bestsellers-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 16px;
       }
     }
 
     @media (min-width: 1024px) {
       .all-bestsellers-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 18px;
       }
     }
@@ -954,6 +956,8 @@
       gap: 14px;
       transition: border-color 0.2s;
       scroll-snap-align: start;
+      min-width: 0;
+      max-width: 100%;
     }
 
     .bestseller-img-box {
@@ -978,6 +982,7 @@
     .bestseller-body {
       flex: 1;
       min-width: 0;
+      max-width: 100%;
     }
 
     .bestseller-name {
@@ -989,6 +994,12 @@
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
+      overflow-wrap: anywhere;
+    }
+
+    .all-bestsellers-grid .bestseller-name {
+      white-space: normal;
+      overflow-wrap: anywhere;
     }
 
     .bestseller-desc {
@@ -1036,6 +1047,8 @@
       scrollbar-width: none;
       -ms-overflow-style: none;
       -webkit-overflow-scrolling: touch;
+      min-width: 0;
+      max-width: 100%;
     }
 
     .category-tabs-wrapper::-webkit-scrollbar {
