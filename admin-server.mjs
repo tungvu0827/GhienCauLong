@@ -466,7 +466,7 @@ async function handlePublish(req, res) {
 
     return sendJson(res, 200, {
       ok: true,
-      url: 'https://tungvu0827.github.io/GhienCauLong/',
+      url: 'https://ghiencaulong.online/',
       message: 'Đã đăng lên web thành công! Đợi 1–2 phút rồi mở web kiểm tra.',
     });
   } catch (err) {

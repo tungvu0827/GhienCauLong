@@ -11,7 +11,7 @@
 
 ## 3. Đăng lên website (1 bấm ngay trong app)
 - Khi chỉnh sửa xong, bấm nút **🚀 ĐĂNG LÊN WEB** ngay trên trang Quản trị → bấm **🚀 Đăng ngay**.
-- Hệ thống tự lưu dữ liệu và đẩy thẳng lên website. Đợi khoảng **1–2 phút** rồi mở https://tungvu0827.github.io/GhienCauLong/ để kiểm tra.
+- Hệ thống tự lưu dữ liệu và đẩy thẳng lên website. Đợi khoảng **1–2 phút** rồi mở https://ghiencaulong.online/ để kiểm tra.
 - Xong việc có thể đóng trình duyệt và tắt cửa sổ dòng lệnh thu nhỏ trên thanh Taskbar.
 
 ## 4. Khôi phục bản cũ (nếu lỡ sửa nhầm)
