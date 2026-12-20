@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#0B0F14" />
   <title>Ghiền Cầu Lông — Bio &amp; Đồ Tuyển Thủ</title>
   <meta name="description" content="Trang link in bio chính thức của Ghiền Cầu Lông: tra cứu vợt, giày, cước của các tuyển thủ hàng đầu thế giới." />
   <meta property="og:title" content="Ghiền Cầu Lông — Bio &amp; Đồ Tuyển Thủ" />
@@ -1611,10 +1613,10 @@
 
     /* 2. CÁC THẺ ĐỒ NGHỀ PRO (VỢT, GIÀY, CƯỚC, CUỐN CÁN) */
     .gear-card-pro {
-      background: #FFFFFF !important;
+      background: #12171E !important;
       border-radius: 16px;
-      border: 1px solid #E2E8F0;
-      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+      border: 1px solid #232D39;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
       overflow: hidden;
       position: relative;
       text-decoration: none;
@@ -1627,8 +1629,8 @@
 
     .gear-card-pro:hover {
       transform: translateY(-2px);
-      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
-      border-color: #CBD5E1;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+      border-color: rgba(215, 255, 62, 0.45);
     }
 
     .gear-brand-tag {
@@ -1643,11 +1645,12 @@
       font-weight: 800;
       letter-spacing: 0.05em;
       text-transform: uppercase;
-      color: #0B0F14;
-      background: var(--accent-lime);
+      color: #FFFFFF;
+      background: #253214;
+      border: 1px solid rgba(215, 255, 62, 0.35);
       padding: 3px 8px;
       border-radius: 5px;
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
       pointer-events: none;
       z-index: 2;
     }
@@ -1655,7 +1658,7 @@
     .gear-brand-tag svg {
       width: 10px;
       height: 10px;
-      fill: #0B0F14;
+      fill: var(--accent-lime);
     }
 
     .gear-pro-watermark {
@@ -1668,7 +1671,7 @@
       align-items: center;
       justify-content: center;
       position: relative;
-      background: #FFFFFF;
+      background: #12171E;
       padding: 12px;
       overflow: hidden; /* Cắt phần ảnh thu phóng tràn khung */
     }
@@ -1690,6 +1693,7 @@
       max-height: 100%;
       object-fit: contain;
       display: block;
+      border-radius: 8px;
       transition: transform 0.15s ease-out;
     }
 
@@ -1698,15 +1702,15 @@
       width: 100%;
       height: 100%;
       min-height: 80px;
-      background: #F1F5F9;
-      border: 1px dashed #CBD5E1;
+      background: #1A212B;
+      border: 1px dashed #334155;
       border-radius: 8px;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
       gap: 6px;
-      color: #64748B;
+      color: #94A3B8;
       font-size: 11.5px;
       font-weight: 600;
       text-align: center;
@@ -1715,13 +1719,13 @@
     }
 
     .gear-img-format-error svg {
-      color: #94A3B8;
+      color: #64748B;
     }
 
     /* THANH PILL CHỨA TÊN SẢN PHẨM */
     .gear-pro-pill-bar {
-      background: #F8FAFC;
-      border: 1px solid #E2E8F0;
+      background: #1A212B;
+      border: 1px solid #2A3544;
       border-radius: 8px;
       margin: 0 10px 6px;
       padding: 7px 10px;
@@ -1735,7 +1739,7 @@
       font-size: 11px;
       font-weight: 700;
       text-transform: uppercase;
-      color: #0F172A;
+      color: #F1F5F9;
       letter-spacing: 0;
       display: block;
       line-height: 1.3;
