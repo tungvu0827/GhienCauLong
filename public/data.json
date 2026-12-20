@@ -18,14 +18,14 @@
       "birthyear": "1983.10.14",
       "portrait": "./images/lindan-profile.jpg",
       "height": "178 cm",
-      "weight": "70 kg",
-      "shoesize": "43",
-      "tension": "29/31 lbs",
+      "weight": "~70 kg",
+      "shoesize": "~43",
+      "tension": "~29/31 lbs",
       "achievements": [
-        "HCV Olympic Bắc Kinh 2008 (Olympic Games)",
-        "HCV Olympic London 2012 (Olympic Games)",
-        "5 lần Vô địch Thế giới (BWF World Championships)",
-        "2 lần Vô địch All England (All England Open)"
+        "HCV Olympic Bắc Kinh 2008 & London 2012",
+        "5 lần Vô địch Thế giới (2006, 2007, 2009, 2011, 2013)",
+        "6 lần Vô địch All England",
+        "Super Grand Slam: đủ 9 danh hiệu lớn nhất"
       ],
       "gear": [
         {
@@ -61,13 +61,13 @@
       "name": "LEE CHONG WEI",
       "country": "MALAYSIA",
       "flag": "MY",
-      "birthplace": "BUKIT MERTAJAM, PENANG",
+      "birthplace": "BAGAN SERAI, PERAK",
       "birthyear": "1982.10.21",
       "portrait": "./images/lcw-profile.jpg",
       "height": "172 cm",
-      "weight": "68 kg",
-      "shoesize": "42",
-      "tension": "30/32 lbs",
+      "weight": "~68 kg",
+      "shoesize": "~42",
+      "tension": "~30/32 lbs",
       "gear": [
         {
           "type": "VỢT",
@@ -95,10 +95,10 @@
         }
       ],
       "achievements": [
-        "3 HCB Olympic (Olympic Games)",
-        "4 Vô địch All England (All England Open)",
+        "3 HCB Olympic (2008, 2012, 2016)",
+        "4 lần Vô địch All England",
         "349 tuần Số 1 Thế giới",
-        "46 Danh hiệu Superseries"
+        "47 danh hiệu Superseries/World Tour"
       ],
       "category": "Đánh đơn",
       "discipline": "Đơn Nam"
@@ -108,12 +108,12 @@
       "name": "KENTO MOMOTA",
       "country": "NHẬT BẢN",
       "flag": "🇯🇵",
-      "birthplace": "Mino, Kagawa",
+      "birthplace": "MINO, KAGAWA",
       "birthyear": "1994.09.01",
       "portrait": "./images/momota-profile.jpg",
       "height": "175 cm",
       "weight": "68 kg",
-      "shoesize": "41.5",
+      "shoesize": "~41.5",
       "tension": "~33/35 lbs",
       "gear": [
         {
@@ -142,10 +142,10 @@
         }
       ],
       "achievements": [
-        "2 Lần Vô địch Thế giới (BWF World Championships)",
-        "2 Lần Vô địch All England (All England Open)",
-        "HCV Đội nam ASIAD (Asian Games Team)",
-        "Career High #1 Đơn nam Thế giới"
+        "2 lần Vô địch Thế giới (2018, 2019)",
+        "Kỷ lục 11 danh hiệu trong 1 mùa (2019, Guinness)",
+        "Vô địch All England 2019",
+        "Số 1 Thế giới (từ 9/2018)"
       ],
       "category": "Đánh đơn",
       "discipline": "Đơn Nam"
@@ -159,9 +159,9 @@
       "birthyear": "1998.03.29",
       "portrait": "./images/lee-zii-jia-profile.jpg",
       "height": "186 cm",
-      "weight": "78 kg",
-      "shoesize": "43",
-      "tension": "31/33 lbs",
+      "weight": "~78 kg",
+      "shoesize": "~43",
+      "tension": "~31/33 lbs",
       "gear": [
         {
           "type": "VỢT",
@@ -189,8 +189,10 @@
         }
       ],
       "achievements": [
-        "HCĐ OLYMPIC PARIS 2024 — THÀNH TÍCH",
-        "#2 THẾ GIỚI (2022) — CAREER HIGH ĐƠN NAM — NỘI DUNG"
+        "HCĐ Olympic Paris 2024",
+        "Vô địch All England 2021",
+        "Vô địch Châu Á 2022",
+        "Số 2 Thế giới (10/2022)"
       ],
       "category": "Đánh đơn",
       "discipline": "Đơn Nam"
@@ -198,20 +200,20 @@
     {
       "id": "viktor-axelsen",
       "name": "VIKTOR AXELSEN",
-      "country": "DENMARK",
+      "country": "ĐAN MẠCH",
       "flag": "DK",
-      "birthplace": "Odense, Denmark",
-      "birthyear": "02/01/1994",
+      "birthplace": "ODENSE, DENMARK",
+      "birthyear": "1994.01.04",
       "portrait": "./images/viktoraxelsen-profile.jpg",
       "height": "194 cm",
-      "weight": "88 kg",
-      "shoesize": "44",
-      "tension": "31 lbs",
+      "weight": "~88 kg",
+      "shoesize": "~44",
+      "tension": "~31 lbs",
       "achievements": [
-        "HCV Olympic Paris 2024 (Olympic Games)",
-        "HCV Olympic Tokyo 2020 (Olympic Games)",
-        "Vô địch Thế giới 2022 (BWF World Championships)",
-        "Vô địch Thế giới 2017 (BWF World Championships)"
+        "2 HCV Olympic (Tokyo 2020, Paris 2024)",
+        "2 lần Vô địch Thế giới (2017, 2022)",
+        "2 lần Vô địch All England (2020, 2022)",
+        "3 lần Vô địch World Tour Finals (2021–2023)"
       ],
       "gear": [
         {
@@ -250,15 +252,15 @@
       "birthplace": "NANTONG, JIANGSU, CHINA",
       "birthyear": "1996.02.28",
       "portrait": "./images/shiyuqi-profile.jpg",
-      "height": "183 cm",
-      "weight": "78 kg",
-      "shoesize": "43",
-      "tension": "30/31 lbs",
+      "height": "184 cm",
+      "weight": "~78 kg",
+      "shoesize": "~43",
+      "tension": "~30/31 lbs",
       "achievements": [
-        "Số 1 Thế Giới Hiện tại",
-        "Vô địch All England 2018 (All England Open)",
-        "Vô địch BWF World Tour Finals",
-        "HCV Thomas Cup"
+        "Vô địch Thế giới 2025",
+        "2 lần Vô địch All England (2018, 2025)",
+        "2 lần Vô địch World Tour Finals (2018, 2024)",
+        "3 HCV Thomas Cup (2018, 2024, 2026)"
       ],
       "gear": [
         {
@@ -302,14 +304,14 @@
       "birthyear": "2002.02.05",
       "portrait": "./images/anseyoung-profile.jpg",
       "height": "170 cm",
-      "weight": "56 kg",
-      "shoesize": "40",
-      "tension": "28/29 lbs",
+      "weight": "~56 kg",
+      "shoesize": "~40",
+      "tension": "~28/29 lbs",
       "achievements": [
-        "Số 1 Thế Giới Đơn Nữ Hiện Tại",
-        "HCV Olympic Paris 2024 (Olympic Games)",
-        "Vô địch Thế giới 2023 (BWF World Championships)",
-        "Vô địch All England 2025"
+        "HCV Olympic Paris 2024",
+        "2 lần Vô địch Thế giới (2023, 2026)",
+        "2 lần Vô địch All England (2023, 2025)",
+        "Kỷ lục 47 danh hiệu quốc tế đơn nữ (10/2026)"
       ],
       "gear": [
         {
@@ -351,18 +353,18 @@
       "flag": "KR",
       "category": "Đánh đôi",
       "discipline": "Đôi Nam / Nam Nữ",
-      "birthplace": "JEONJU, SOUTH KOREA",
+      "birthplace": "BUAN, NORTH JEOLLA, SOUTH KOREA",
       "birthyear": "1997.09.04",
       "portrait": "./images/seo-seung-jae-profile.jfif",
       "height": "182 cm",
-      "weight": "75–80 kg",
-      "shoesize": "43–44 EU",
-      "tension": "29/30 lbs",
+      "weight": "~75–80 kg",
+      "shoesize": "~43–44",
+      "tension": "~29/30 lbs",
       "achievements": [
-        "Vô địch Thế giới 2023 Đôi nam (BWF World Championships)",
-        "Vô địch Thế giới 2023 Đôi nam nữ (BWF World Championships)",
-        "Vô địch Thế giới 2025 Đôi nam (BWF World Championships)",
-        "Vô địch All England 2025 & 2026 (All England Open)"
+        "Vô địch Thế giới 2023 (Đôi nam & Đôi nam nữ)",
+        "Vô địch Thế giới 2025 Đôi nam",
+        "2 lần Vô địch All England (2025, 2026)",
+        "2 lần Vô địch World Tour Finals (2025, 2026)"
       ],
       "gear": [
         {
@@ -402,18 +404,18 @@
       "flag": "KR",
       "category": "Đánh đôi",
       "discipline": "Đôi Nam / Nam Nữ",
-      "birthplace": "SUWON,  SOUTH KOREA",
+      "birthplace": "SUWON, SOUTH KOREA",
       "birthyear": "1999.06.02",
       "portrait": "./images/kimwonho-profile.webp",
       "height": "184 cm",
-      "weight": "78–82 kg",
-      "shoesize": "43–44",
-      "tension": "30/31 lbs",
+      "weight": "~78–82 kg",
+      "shoesize": "~43–44",
+      "tension": "~30/31 lbs",
       "achievements": [
-        "HCB Olympic Paris 2024 Đôi nam nữ (Olympic Games)",
-        "Vô địch Thế giới 2025 Đôi nam (BWF World Championships)",
-        "Vô địch All England 2025 (All England Open)",
-        "Vô địch All England 2026 (All England Open)"
+        "HCB Olympic Paris 2024 Đôi nam nữ",
+        "Vô địch Thế giới 2025 Đôi nam",
+        "2 lần Vô địch All England (2025, 2026)",
+        "2 lần Vô địch World Tour Finals (2025, 2026)"
       ],
       "gear": [
         {
@@ -457,14 +459,14 @@
       "birthyear": "1997.04.29",
       "portrait": "./images/chiharushida.jfif",
       "height": "162 cm",
-      "weight": "52 kg",
-      "shoesize": "38–39",
-      "tension": "27–29 lbs",
+      "weight": "~52 kg",
+      "shoesize": "~38–39",
+      "tension": "~27–29 lbs",
       "achievements": [
-        "HCĐ Olympic Paris 2024 (Olympic Games)",
-        "Vô địch All England 2022 (All England Open)",
-        "Vô địch All England 2023 (All England Open)",
-        "Career High #2 thế giới Đôi nữ"
+        "HCĐ Olympic Paris 2024",
+        "2 lần Vô địch All England (2022, 2025)",
+        "HCĐ Thế giới 2025",
+        "Số 2 Thế giới Đôi nữ (11/2022)"
       ],
       "gear": [
         {
@@ -508,14 +510,14 @@
       "birthyear": "1996.10.20",
       "portrait": "./images/ginting-profile.jfif",
       "height": "171 cm",
-      "weight": "66 kg",
-      "shoesize": "41–42",
-      "tension": "31 lbs",
+      "weight": "~66 kg",
+      "shoesize": "~41–42",
+      "tension": "~31 lbs",
       "achievements": [
-        "HCĐ Olympic Tokyo 2020 (Olympic Games)",
-        "Vô địch Châu Á 2023 (Badminton Asia Championships)",
-        "Vô địch Singapore Open 2023",
-        "Career High #2 Thế giới"
+        "HCĐ Olympic Tokyo 2020",
+        "HCV Thomas Cup 2020",
+        "Vô địch Châu Á 2023",
+        "Số 2 Thế giới (1/2023)"
       ],
       "gear": [
         {
@@ -555,18 +557,18 @@
       "flag": "CN",
       "category": "Đánh đơn",
       "discipline": "Đơn Nam",
-      "birthplace": "HUBEI, CHINA",
+      "birthplace": "SHASHI, JINGZHOU, HUBEI, CHINA",
       "birthyear": "1989.01.18",
       "portrait": "./images/chenlong-profile.jpg",
-      "height": "187–188 cm",
-      "weight": "75–81 kg",
-      "shoesize": "43–44",
-      "tension": "32–33 lbs",
+      "height": "187 cm",
+      "weight": "75 kg",
+      "shoesize": "~43–44",
+      "tension": "~32–33 lbs",
       "achievements": [
-        "HCV Olympic Rio 2016 (Olympic Games)",
-        "HCB Olympic Tokyo 2020 (Olympic Games)",
-        "Vô địch Thế giới 2014 (BWF World Championships)",
-        "Vô địch Thế giới 2015 (BWF World Championships)"
+        "HCV Olympic Rio 2016",
+        "HCB Olympic Tokyo 2020 & HCĐ London 2012",
+        "2 lần Vô địch Thế giới (2014, 2015)",
+        "2 lần Vô địch All England (2013, 2015)"
       ],
       "gear": [
         {
@@ -610,14 +612,14 @@
       "birthyear": "2001.05.11",
       "portrait": "./images/kunlavut-profile.jpg",
       "height": "177 cm",
-      "weight": "80–85 kg",
-      "shoesize": "42–43",
-      "tension": "32 lbs",
+      "weight": "85 kg",
+      "shoesize": "~42–43",
+      "tension": "~32 lbs",
       "achievements": [
-        "HCB Olympic Paris 2024 (Olympic Games)",
-        "Vô địch Thế giới 2023 (BWF World Championships)",
-        "HCB Thế giới 2025 (BWF World Championships)",
-        "Vô địch Malaysia Open 2026 (Malaysia Open Super 1000)"
+        "HCB Olympic Paris 2024",
+        "Vô địch Thế giới 2023",
+        "Số 1 Thế giới (6/2025)",
+        "Vô địch Malaysia Open 2026"
       ],
       "gear": [
         {
@@ -661,14 +663,14 @@
       "birthyear": "1997.04.27",
       "portrait": "./images/antosen-profile.jpg",
       "height": "185 cm",
-      "weight": "80 kg",
-      "shoesize": "44–45",
-      "tension": "31/33 lbs",
+      "weight": "~80 kg",
+      "shoesize": "~44–45",
+      "tension": "~31/33 lbs",
       "achievements": [
-        "HCB Vô địch Thế giới 2019 (BWF World Championships)",
-        "HCĐ Vô địch Thế giới 2021, 2023, 2025 (BWF World Championships)",
-        "Vô địch Châu Âu 2021 & 2024 (European Championships)",
-        "Vô địch Malaysia Open 2024 (Malaysia Open)"
+        "Số 1 Thế giới (12/2026)",
+        "2 lần Vô địch World Tour Finals (2020, 2026)",
+        "HCB Thế giới 2019 + 3 HCĐ (2021, 2023, 2025)",
+        "2 lần Vô địch Châu Âu (2021, 2024)"
       ],
       "gear": [
         {
@@ -712,13 +714,14 @@
       "birthyear": "2001.05.07",
       "portrait": "./images/wangchang-profile.webp",
       "height": "181 cm",
-      "weight": "72 kg",
-      "shoesize": "EU 43–44",
-      "tension": "28/30 lbs",
+      "weight": "~72 kg",
+      "shoesize": "~43–44",
+      "tension": "~28/30 lbs",
       "achievements": [
-        "Vô địch Thế giới 2026 (BWF World Championships)",
-        "HCB Olympic Paris 2024 (Olympic Games)",
-        "Từng đạt Số 1 Thế Giới cùng Liang Wei Keng"
+        "Vô địch Thế giới 2026",
+        "HCB Olympic Paris 2024",
+        "2 HCV Thomas Cup (2024, 2026)",
+        "Số 1 Thế giới cùng Liang Wei Keng (10/2023)"
       ],
       "gear": [
         {
@@ -761,14 +764,15 @@
       "birthplace": "GUANGZHOU, GUANGDONG, CHINA",
       "birthyear": "2000.11.30",
       "portrait": "./images/liang-profile.jfif",
-      "height": "175 cm",
-      "weight": "77 kg",
-      "shoesize": "EU 43–44",
-      "tension": "29/31 lbs",
+      "height": "177 cm",
+      "weight": "~77 kg",
+      "shoesize": "~43–44",
+      "tension": "~29/31 lbs",
       "achievements": [
-        "Vô địch Thế giới 2026 (BWF World Championships)",
-        "HCB Olympic Paris 2024 (Olympic Games)",
-        "Từng đạt Số 1 Thế Giới cùng Wang Chang"
+        "Vô địch Thế giới 2026",
+        "HCB Olympic Paris 2024",
+        "2 HCV Thomas Cup (2024, 2026)",
+        "Số 1 Thế giới cùng Wang Chang (10/2023)"
       ],
       "gear": [
         {
@@ -812,14 +816,14 @@
       "birthyear": "1997.02.24",
       "portrait": "./images/aaron-chia-profile.webp",
       "height": "168 cm",
-      "weight": "72 kg",
-      "shoesize": "EU 42–43",
-      "tension": "32 lbs",
+      "weight": "~72 kg",
+      "shoesize": "~42–43",
+      "tension": "~32 lbs",
       "achievements": [
-        "Vô địch Thế giới 2022 (BWF World Championships)",
-        "HCB Thế giới 2026 (BWF World Championships)",
+        "Vô địch Thế giới 2022",
+        "HCB Thế giới 2026",
         "Vô địch Châu Á 2025",
-        "HCĐ Olympic Paris 2024"
+        "2 HCĐ Olympic (Tokyo 2020, Paris 2024)"
       ],
       "gear": [
         {
@@ -863,14 +867,14 @@
       "birthyear": "1998.02.17",
       "portrait": "./images/soh-wooi-yik-profile.jfif",
       "height": "185 cm",
-      "weight": "73 kg",
-      "shoesize": "44–45",
-      "tension": "30–31 lbs",
+      "weight": "~73 kg",
+      "shoesize": "~44–45",
+      "tension": "~30–31 lbs",
       "achievements": [
-        "Vô địch Thế giới 2022 (BWF World Championships)",
-        "HCB Thế giới 2026 (BWF World Championships)",
+        "Vô địch Thế giới 2022",
+        "HCB Thế giới 2026",
         "Vô địch Châu Á 2025",
-        "HCĐ Olympic Paris 2024"
+        "2 HCĐ Olympic (Tokyo 2020, Paris 2024)"
       ],
       "gear": [
         {
@@ -915,13 +919,13 @@
       "portrait": "./images/feng-yanzhe-profile.jpg",
       "height": "195 cm",
       "weight": "~82–83 kg",
-      "shoesize": "EU 45–46",
-      "tension": "29–31 lbs",
+      "shoesize": "~45–46",
+      "tension": "~29–31 lbs",
       "achievements": [
-        "HCB Thế giới 2026 (BWF World Championships)",
-        "Vô địch China Masters 2026",
+        "HCB Thế giới 2026",
+        "2 lần Vô địch World Tour Finals (2025, 2026)",
         "Vô địch Châu Á 2024",
-        "Từng đạt Số 1 Thế Giới cùng Huang Dongping"
+        "Số 1 Thế giới cùng Huang Dongping"
       ],
       "gear": [
         {
@@ -962,17 +966,17 @@
       "category": "Đánh đôi",
       "discipline": "Đôi Nam Nữ",
       "birthplace": "NAN'AN, QUANZHOU, FUJIAN, CHINA",
-      "birthyear": "1995",
+      "birthyear": "1995.04.30",
       "portrait": "./images/huang-dongping-profile.jpg",
       "height": "165 cm",
-      "weight": "55–60 kg",
-      "shoesize": "EU 39–40",
-      "tension": "27 lbs",
+      "weight": "~55–60 kg",
+      "shoesize": "~39–40",
+      "tension": "~27 lbs",
       "achievements": [
-        "HCV Olympic Tokyo 2020",
-        "HCB Thế giới 2026 (BWF World Championships)",
-        "Vô địch Châu Á 2024",
-        "Đạt Số 1 Thế Giới cùng Feng Yanzhe"
+        "HCV Olympic Tokyo 2020 (Đôi nam nữ)",
+        "3 lần Vô địch World Tour Finals (2018, 2025, 2026)",
+        "2 HCB Thế giới (2018, 2026)",
+        "Số 1 Thế giới cùng Feng Yanzhe"
       ],
       "gear": [
         {
@@ -1008,7 +1012,7 @@
     {
       "id": "lin-chun-yi",
       "name": "LIN CHUN YI",
-      "country": "CHINESE TAIPEI",
+      "country": "ĐÀI BẮC TRUNG HOA",
       "flag": "🇹🇼",
       "category": "Đánh đơn",
       "discipline": "Đơn Nam",
@@ -1016,14 +1020,14 @@
       "birthyear": "1999.10.02",
       "portrait": "./images/lin-chun-yi-profile.jpg",
       "height": "181 cm",
-      "weight": "70 kg - 72 kg",
-      "shoesize": "EU 42-44",
-      "tension": "30 lbs",
+      "weight": "~70–72 kg",
+      "shoesize": "~42–44",
+      "tension": "~30 lbs",
       "achievements": [
-        "Vô địch All England Open 2026",
+        "Vô địch All England 2026",
         "Vô địch India Open 2026",
         "Vô địch Taipei Open 2024",
-        "Hạng cao nhất thế giới: Số 8"
+        "Số 8 Thế giới (3/2026)"
       ],
       "gear": [
         {
@@ -1066,15 +1070,15 @@
       "birthplace": "ALMORA, UTTARAKHAND, INDIA",
       "birthyear": "2001.08.16",
       "portrait": "./images/lakshya-sen-profile.jpg",
-      "height": "179–180 cm",
-      "weight": "65 kg",
-      "shoesize": "EU 42–43",
-      "tension": "30–31 lbs",
+      "height": "180 cm",
+      "weight": "~65 kg",
+      "shoesize": "~42–43",
+      "tension": "~30–31 lbs",
       "achievements": [
-        "HCĐ BWF World Championships 2021",
-        "Á quân All England Open 2026",
-        "Á quân All England Open 2022",
-        "Vô địch Canada Open 2023"
+        "HCĐ Thế giới 2021",
+        "HCV Thomas Cup 2022",
+        "HCV Commonwealth Games 2022",
+        "Á quân All England (2022, 2026)"
       ],
       "gear": [
         {
@@ -1118,14 +1122,14 @@
       "birthyear": "1997.07.04",
       "portrait": "./images/chirag-shetty-profile.jpg",
       "height": "187 cm",
-      "weight": "75 kg",
-      "shoesize": "EU 44–45",
-      "tension": "31 lbs",
+      "weight": "~75 kg",
+      "shoesize": "~44–45",
+      "tension": "~31 lbs",
       "achievements": [
-        "Vô địch China Masters 2026",
-        "HCV Asian Games 2022/2023",
-        "Vô địch Badminton Asia Championships 2023",
-        "Từng đạt Số 1 Thế Giới cùng Satwiksairaj Rankireddy"
+        "HCV Thomas Cup 2022",
+        "HCV Asian Games Hàng Châu 2022",
+        "Vô địch Châu Á 2023",
+        "Số 1 Thế giới cùng Satwiksairaj (10/2023)"
       ],
       "gear": [
         {
@@ -1169,14 +1173,14 @@
       "birthyear": "2000.08.13",
       "portrait": "./images/satwiksairaj-rankireddy-profile.jpg",
       "height": "184 cm",
-      "weight": "77 kg",
-      "shoesize": "EU 44–45",
-      "tension": "32 lbs",
+      "weight": "~77 kg",
+      "shoesize": "~44–45",
+      "tension": "~32 lbs",
       "achievements": [
-        "Kỷ lục Guinness cú đánh cầu lông nhanh nhất nam: 565 km/h",
-        "HCV Asian Games 2022/2023",
-        "Vô địch China Masters 2026",
-        "Từng đạt Số 1 Thế Giới cùng Chirag Shetty"
+        "Kỷ lục Guinness cú đánh nhanh nhất (nam): 565 km/h",
+        "HCV Thomas Cup 2022",
+        "HCV Asian Games Hàng Châu 2022",
+        "Số 1 Thế giới cùng Chirag Shetty (10/2023)"
       ],
       "gear": [
         {
@@ -1220,14 +1224,14 @@
       "birthyear": "1997.06.13",
       "portrait": "./images/watanabe-profile.jpg",
       "height": "167 cm",
-      "weight": "56 kg",
-      "shoesize": "EU 41–42",
+      "weight": "~56 kg",
+      "shoesize": "~41–42",
       "tension": "~32 lbs",
       "achievements": [
-        "HCĐ Olympic Paris 2024 — Mixed Doubles",
-        "Vô địch Korea Masters 2026 — Mixed Doubles",
-        "Vô địch Taipei Open 2026 — Mixed Doubles",
-        "Vô địch All England 2021 — Men's Doubles"
+        "2 HCĐ Olympic Đôi nam nữ (Tokyo 2020, Paris 2024)",
+        "5 danh hiệu All England (ĐNN 2018, 2021, 2022; ĐN 2020, 2021)",
+        "2 HCB Thế giới Đôi nam nữ (2021, 2022)",
+        "Số 1 Thế giới Đôi nam nữ (11/2022)"
       ],
       "gear": [
         {
@@ -1271,14 +1275,14 @@
       "birthyear": "1996.08.01",
       "portrait": "./images/higashino-profile.jfif",
       "height": "160 cm",
-      "weight": "56kg",
-      "shoesize": "EU 39–40",
-      "tension": "28/30 lbs",
+      "weight": "~56 kg",
+      "shoesize": "~39–40",
+      "tension": "~28/30 lbs",
       "achievements": [
-        "HCĐ Olympic Paris 2024 — Mixed Doubles",
-        "Vô địch Japan Open 2023 — Mixed Doubles",
-        "Vô địch All England 2022 — Mixed Doubles",
-        "Vô địch India Open 2025 — Women's Doubles"
+        "2 HCĐ Olympic Đôi nam nữ (Tokyo 2020, Paris 2024)",
+        "3 lần Vô địch All England Đôi nam nữ (2018, 2021, 2022)",
+        "2 HCB Thế giới Đôi nam nữ (2021, 2022)",
+        "Số 1 Thế giới Đôi nam nữ (11/2022)"
       ],
       "gear": [
         {
@@ -1322,14 +1326,14 @@
       "birthyear": "1997.02.26",
       "portrait": "./images/zhengsiwei-profile.jfif",
       "height": "176 cm",
-      "weight": "75–80 kg",
-      "shoesize": "EU 42–43",
-      "tension": "32 lbs",
+      "weight": "~75–80 kg",
+      "shoesize": "~42–43",
+      "tension": "~32 lbs",
       "achievements": [
-        "HCV Olympic Paris 2024",
-        "HCV Asian Games 2022/2023",
-        "HCV Asian Games 2018",
-        "Từng đạt Số 1 Thế Giới cùng Huang Yaqiong"
+        "HCV Olympic Paris 2024 (+ HCB Tokyo 2020)",
+        "3 lần Vô địch Thế giới (2018, 2019, 2022)",
+        "2 HCV Asian Games (2018, 2022)",
+        "Số 1 Thế giới cùng Huang Yaqiong"
       ],
       "gear": [
         {
@@ -1372,15 +1376,15 @@
       "birthplace": "QUZHOU, ZHEJIANG, CHINA",
       "birthyear": "1994.02.28",
       "portrait": "./images/huang-yaqiong-profile.webp",
-      "height": "164 cm",
-      "weight": "52kg",
-      "shoesize": "EU 39–40",
-      "tension": "28/30 lbs",
+      "height": "165 cm",
+      "weight": "~52 kg",
+      "shoesize": "~39–40",
+      "tension": "~28/30 lbs",
       "achievements": [
-        "HCV Olympic Paris 2024",
-        "HCV National Games 2025",
-        "HCV Asian Games 2022/2023",
-        "Từng đạt Số 1 Thế Giới cùng Zheng Siwei"
+        "HCV Olympic Paris 2024 (+ HCB Tokyo 2020)",
+        "3 lần Vô địch Thế giới (2018, 2019, 2022)",
+        "2 HCV Asian Games (2018, 2022)",
+        "Số 1 Thế giới cùng Zheng Siwei"
       ],
       "gear": [
         {

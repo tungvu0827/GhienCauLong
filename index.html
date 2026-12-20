@@ -1567,6 +1567,14 @@
       margin-top: 2px;
     }
 
+    .pro-stats-note {
+      font-size: 9.5px;
+      font-weight: 500;
+      color: #64748B;
+      margin-top: 10px;
+      line-height: 1.4;
+    }
+
     /* 1.1 DANH HIỆU NỔI BẬT CỦA VĐV (HIỂN THỊ DƯỚI KHỐI THÔNG SỐ) */
     .pro-achievements-wrap {
       margin-top: 14px;
@@ -4725,6 +4733,7 @@
                 </div>
               </div>
             </div>
+            <div class="pro-stats-note">~ : số ước tính, chưa có nguồn chính thức.</div>
 
             ${Array.isArray(athlete.achievements) && athlete.achievements.filter(a => a && a.trim()).length > 0 ? `
               <div class="pro-achievements-wrap">
