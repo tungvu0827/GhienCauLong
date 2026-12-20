@@ -1371,9 +1371,9 @@
       display: flex;
       flex-direction: row;
       align-items: stretch;
-      gap: 10px;
+      gap: 12px;
       position: relative;
-      min-height: 195px;
+      min-height: 210px;
     }
 
     /* Cột chữ dọc nghệ thuật: K, I, M đứng riêng 1 cột, ảnh không bao giờ đè lên */
@@ -1403,9 +1403,10 @@
 
     /* Khung ảnh chân dung độc lập */
     .pro-portrait-wrap {
-      width: 110px;
+      width: 132px;
+      min-height: 205px;
       flex-shrink: 0;
-      border-radius: 12px;
+      border-radius: 14px;
       overflow: hidden;
       background: #0B0F14;
       border: 1px solid #232D39;
@@ -1417,10 +1418,24 @@
     .pro-portrait-photo {
       width: 100%;
       height: 100%;
-      max-height: 210px;
+      max-height: 230px;
       object-fit: cover;
       object-position: top center;
       display: block;
+    }
+
+    @media (min-width: 720px) {
+      .pro-card-top {
+        min-height: 230px;
+        gap: 14px;
+      }
+      .pro-portrait-wrap {
+        width: 152px;
+        min-height: 225px;
+      }
+      .pro-portrait-photo {
+        max-height: 248px;
+      }
     }
 
     /* Cột thông tin bên phải */
@@ -1681,7 +1696,12 @@
     }
 
     .gear-pro-img-box.shoe-box {
-      height: 155px;
+      height: 150px;
+    }
+
+    .gear-pro-img-box.shoe-box img {
+      max-width: 190px;
+      max-height: 124px;
     }
 
     .gear-pro-img-box.acc-box {
@@ -1813,7 +1833,11 @@
         height: 145px;
       }
       .gear-pro-img-box.shoe-box {
-        height: 140px;
+        height: 138px;
+      }
+      .gear-pro-img-box.shoe-box img {
+        max-width: 165px;
+        max-height: 112px;
       }
       .gear-pro-img-box.acc-box {
         height: 120px;
